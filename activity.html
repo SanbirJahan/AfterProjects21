@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <p>CLick the button to get a time based greeting</p>
+        <button onclick="myFunction()">Try it!</button>
+        <h2>Javascript while Loop</h2>
+        <p id="hour"></p>
+        <p id="greet"></p>
+        <p id="number"></p>
+        <script>
+            function myFunction(){
+                var greeting;
+                var time = new Date().getHours();
+
+                if (time < 5){
+                    greeting = "good morning";
+                }
+                else if(time < 10){
+                    greeting = "good noon";
+                }
+                else if (time < 15){
+                    greeting = "good afternoon";
+                }
+            else if (time < 18){
+                    greeting = "good evening";
+                }
+                else (time < 22){
+                    greeting ="good night";
+
+                }
+                  document.getElementById("hour").innerHTML = "current hour is : " + time;
+                 document.getElementById("greet").innerHTML = greeting;
+            }
+                 var text ="";
+            var i = 0;
+            while (i<10){
+                text+="<br> the number is"+ i;
+                ++i;}
+            document.getElementById("number").innerHTML=text;
+        </script>
+
+            
+        </script>
+    </body>
+</html>
